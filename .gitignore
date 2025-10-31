@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs & caches
+*.log
+*.tmp
+*.cache/
+.pytest_cache/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment / secrets
+.env
+.env.*
+
+# SeleniumBase / Webdriver artifacts
+latest_logs/
+saved_downloads/
+saved_screenshots/
+webdriver/
+
+# Generated data files
+*.json
+*.csv
+
+# Coverage / reports
+htmlcov/
+.coverage*
+coverage.xml
+
+# Build / dist
+build/
+dist/
+*.spec
